@@ -2,70 +2,49 @@
   <img src="assets/hero.svg" width="100%" alt="Huang Xu — AI and intelligent systems; speech, machine learning, knowledge and reasoning" />
 </div>
 
-<p align="center">
-  <strong>Master 2 Computer Science · Université Paris Cité</strong><br/>
-  Research interests: speech &amp; language processing, machine learning, knowledge representation and intelligent agents.
-</p>
+**M2 Computer Science · Université Paris Cité** · Paris, France  
+I work on speech processing and combinatorial optimization. I’m looking for a research internship in AI, with a particular interest in recommendation systems and intelligent agents.
 
-<p align="center">
-  <a href="#selected-projects"><b>Projects</b></a> &nbsp;·&nbsp;
-  <a href="#technical-toolbox"><b>Toolbox</b></a> &nbsp;·&nbsp;
-  <a href="#research--education"><b>Research &amp; education</b></a> &nbsp;·&nbsp;
-  <a href="#en-français"><b>FR</b></a>
-</p>
+[Research](#interview-transcription) · [Optimization](#multi-day-route-optimization) · [More projects](#more-projects) · [En français](#en-français)
 
-## About me
+## Interview transcription
 
-Hi, I'm **Huang Xu (黄旭)**, a graduate computer science student in Paris. I'm interested in how AI systems turn raw information into useful, structured outputs: from speech and documents to semantic graphs and optimization problems.
+**Université de Tours · LIFAT & Usetech’Lab** · April–July 2026
 
-My M1 research internship focused on speaker diarization, automatic transcription and collaborative LLM-assisted post-correction. In M2, I'm studying intelligent agents, computational argumentation, reinforcement learning and automated planning. I enjoy learning through experiments, understanding the limitations of models, and documenting what can be reproduced.
+Who said what, and where should a reviewer listen again? During my M1 internship, I worked on speaker diarization and transcription. I aligned Whisper word timestamps with speaker turns and flagged possible overlapping speech for review.
 
-**Currently:** exploring research and applied AI opportunities for a Master 2 internship.
+<a href="https://github.com/huangxu-hub/huangxu-hub/blob/main/RESEARCH.md"><img src="assets/research-overview.svg" width="100%" alt="Interview audio, speaker diarization and transcription, LLM-assisted correction and human review" /></a>
 
-## Selected projects
+| Stage | Implementation |
+| --- | --- |
+| [**1 · Speech processing**](https://github.com/huangxu-hub/speaker-diarization-transcription/tree/main/historical-research) | My focus was speaker segmentation, clustering and alignment. Inspect the Python code for [word-to-speaker alignment](https://github.com/huangxu-hub/speaker-diarization-transcription/blob/main/historical-research/scripts/generic_merge_words_diarization.py) and [overlap detection](https://github.com/huangxu-hub/speaker-diarization-transcription/blob/main/historical-research/scripts/detect_speech_overlap_candidates.py). |
+| [**2 · Transcript review**](https://github.com/huangxu-hub/llm-transcript-postcorrection) | [Zhihao Guo](https://github.com/zhihao-guo) developed the post-correction application. Reviewers can compare LLM suggestions with the original text, edit speaker turns and export annotations. |
 
-### Research project — Speaker diarization &amp; LLM-enhanced transcription
+[Research overview and reproducibility notes](https://github.com/huangxu-hub/huangxu-hub/blob/main/RESEARCH.md) · [Synthetic interview](https://github.com/huangxu-hub/llm-transcript-postcorrection/blob/main/examples/synthetic_interview.md) · [Offline tests](https://github.com/huangxu-hub/llm-transcript-postcorrection/blob/main/tests/test_offline.py)
 
-<a href="RESEARCH.md">
-  <img src="assets/research-overview.svg" width="100%" alt="One research project: audio to diarization and ASR to LLM post-correction and human validation" />
-</a>
+## Multi-day route optimization
 
-**Université de Tours / LIFAT & Usetech’Lab** · `Research internship` · April–July 2026
+<a href="https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu"><img src="assets/multiday-routing.svg" width="100%" alt="Multi-day routing in Java using greedy construction, local search and iterated local search" /></a>
 
-A two-stage research workflow for turning recorded interviews into structured, speaker-labelled transcripts, followed by LLM-assisted correction and discourse enrichment. Human review remains essential.
+In this joint Java project with Zhihao Guo, we compared three algorithms for choosing which stops to visit while respecting opening hours, daily distance limits and overnight hotel connections.
 
-**[Explore the full research project →](RESEARCH.md)**
+**Iterated local search scored higher on 35 of 36 instances** and tied on the remaining instance compared with standard local search. It also took longer on all 36. We compared mean scores over 10 runs per method and instance.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<b><a href="https://github.com/huangxu-hub/speaker-diarization-transcription">Phase 1 — Diarization &amp; transcription ↗</a></b><br/>
-<sub>Python · pyannote.audio · Whisper</sub><br/><br/>
-Speaker segmentation, embeddings and clustering, timestamp alignment and quality analysis. Recovered research scripts and a separate demonstration.
-</td>
-<td width="50%" valign="top">
-<b><a href="https://github.com/huangxu-hub/llm-transcript-postcorrection">Phase 2 — LLM post-correction &amp; enrichment ↗</a></b><br/>
-<sub>Python · Qwen · Gemma · Streamlit</sub><br/><br/>
-Original application source supplied by collaborator <a href="https://github.com/zhihao-guo">Zhihao Guo</a>: conservative text correction, discourse enrichment, human validation and exports. Four offline tests passed.
-</td>
-</tr>
-</table>
+[Source code](https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu/tree/main/src/solver) · [Experiment setup](https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu/blob/main/src/Main.java) · [Results for all 36 instances](https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu/blob/main/solutions/results.csv)
 
-<sub>Public code is organized by phase; private interview data and credentials are excluded. The recovered repositories have not been verified together as a one-command pipeline.</sub>
-
-### Other academic projects and learning prototypes
+## More projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/huangxu-hub/box-office-prediction"><img src="assets/box-office.svg" alt="Box-office prediction | machine learning" width="100%" /></a>
 <br/><b><a href="https://github.com/huangxu-hub/box-office-prediction">Box-office prediction ↗</a></b><br/>
-Random forest regression from film metadata. Original group work: data cleaning, exploratory data analysis and reporting. The published implementation is a documented AI-assisted reconstruction.
+I cleaned the film data, explored revenue patterns and wrote the group report. The public random forest implementation is an AI-assisted reconstruction.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/huangxu-hub/cinema-knowledge-graph"><img src="assets/knowledge-graph.svg" alt="Cinema knowledge graph | semantic web" width="100%" /></a>
 <br/><b><a href="https://github.com/huangxu-hub/cinema-knowledge-graph">Cinema knowledge graph ↗</a></b><br/>
-Collaborative M1 project: RDF/RDFS cinema ontology, structured knowledge and SPARQL queries. Original recovered source files.
+Zhihao Guo and I modelled films, people and cinemas in RDF/RDFS. <a href="https://github.com/huangxu-hub/cinema-knowledge-graph/blob/main/cinema-queries.sparql">Seven SPARQL operations</a> query and update the graph.
 </td>
 </tr>
 <tr>
@@ -81,14 +60,6 @@ AI-assisted learning prototype: text chunking, cosine similarity, citations and 
 </td>
 </tr>
 </table>
-
-<a href="https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu">
-  <img src="assets/multiday-routing.svg" width="100%" alt="Multi-day route optimization: greedy, local search and iterated local search in Java" />
-</a>
-
-**[Multi-day route optimization →](https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu)** &nbsp; `M1 coursework` · `Collaborative · Original repository`
-
-Joint project with Zhihao Guo: time-window constrained routing across multiple days with hotel continuity and score maximization. Java implementations of greedy construction, local search and iterated local search; 36 problem instances, solution files and CSV experiment results.
 
 **Other collaborative work:** [Hackathon project](https://github.com/beieb/hackaton).
 
@@ -106,16 +77,6 @@ Joint project with Zhihao Guo: time-window constrained routing across multiple d
 
 <img src="assets/badge-7.svg" alt="pyannote.audio" /> <img src="assets/badge-8.svg" alt="Whisper" /> <img src="assets/badge-streamlit.svg" alt="Streamlit" /> <img src="assets/badge-9.svg" alt="RDF / RDFS" /> <img src="assets/badge-10.svg" alt="SPARQL" />
 
-| Area | Methods and concepts |
-| --- | --- |
-| Speech processing | VAD, speaker segmentation, embeddings, clustering, diarization evaluation (DER/JER), ASR |
-| Machine learning | data preparation, exploratory analysis, regression, random forests, cross-validation principles, MAE/RMSE/R² |
-| Language models &amp; human review | prompt design, structured model output, conservative correction guards, Streamlit, transcript enrichment |
-| Knowledge &amp; retrieval | RDF, RDFS, OWL concepts, SPARQL, vector similarity, RAG |
-| Optimization &amp; agents | CVRP heuristics, greedy construction, local search, iterated local search, constraint modeling, reinforcement learning, multi-agent systems, argumentation, automated planning |
-
-The toolbox combines techniques from my research and coursework. The optional components and experimental limitations of each public implementation are described in its repository.
-
 ## Research &amp; education
 
 | Period | Institution &amp; focus |
@@ -126,12 +87,8 @@ The toolbox combines techniques from my research and coursework. The optional co
 
 ## En français
 
-Étudiante en **Master 2 Informatique à l’Université Paris Cité**, après un Master 1 à l’Université de Tours. Je m’intéresse au traitement automatique de la parole, à l’apprentissage automatique, aux graphes de connaissances, à l’optimisation et aux systèmes multi-agents.
+Étudiante en **M2 Informatique à l’Université Paris Cité**, je recherche un stage de recherche en IA. Je m’intéresse particulièrement aux systèmes de recommandation et aux agents intelligents.
 
-Mon stage de M1 comporte deux phases complémentaires : diarisation/transcription et post-correction collaborative par LLM. Mes dépôts présentent notamment des scripts de recherche retrouvés, des travaux académiques collaboratifs et des prototypes de révision documentés. Les sources historiques, les reconstructions récentes et les contributions de groupe sont distinguées dans les README.
+À Tours, j’ai travaillé sur la diarisation et l’alignement des mots avec les tours de parole. [Le projet de stage](https://github.com/huangxu-hub/huangxu-hub/blob/main/RESEARCH.md) comprend aussi un outil de post-correction par LLM développé par Zhihao Guo. En optimisation combinatoire, nous avons [comparé trois méthodes de recherche](https://github.com/zhihao-guo/CO_Projet_Zhihao_Xu/blob/main/solutions/results.csv) sur 36 instances en examinant à la fois le score et le temps de calcul.
 
----
-
-<p align="center">
-  <sub>Research · code · experiments — <a href="https://github.com/huangxu-hub?tab=repositories">explore all repositories</a></sub>
-</p>
+[All repositories →](https://github.com/huangxu-hub?tab=repositories)
