@@ -24,21 +24,36 @@ My M1 research internship focused on speaker diarization, automatic transcriptio
 
 ## Selected projects
 
-<a href="https://github.com/huangxu-hub/speaker-diarization-transcription">
-  <img src="assets/research.svg" width="100%" alt="Speaker diarization and transcription — research internship, Python, pyannote.audio and Whisper" />
+### Research project — Speaker diarization &amp; LLM-enhanced transcription
+
+<a href="RESEARCH.md">
+  <img src="assets/research-overview.svg" width="100%" alt="One research project: audio to diarization and ASR to LLM post-correction and human validation" />
 </a>
 
-**[Speaker diarization &amp; transcription →](https://github.com/huangxu-hub/speaker-diarization-transcription)** &nbsp; `Research internship · Phase 1` · `April–July 2026`
+**Université de Tours / LIFAT & Usetech’Lab** · `Research internship` · April–July 2026
 
-Speech segmentation, speaker embeddings and clustering, timestamp alignment with automatic transcription, post-processing and quality analysis. The repository includes recovered historical research scripts and a separate demonstration; confidential audio and transcripts are not included.
- 
-<a href="https://github.com/huangxu-hub/llm-transcript-postcorrection">
-  <img src="assets/postcorrection.svg" width="100%" alt="LLM transcript post-correction — research phase 2, Streamlit, Qwen and Gemma" />
-</a>
+A two-stage research workflow for turning recorded interviews into structured, speaker-labelled transcripts, followed by LLM-assisted correction and discourse enrichment. Human review remains essential.
 
-**[LLM transcript post-correction &amp; enrichment →](https://github.com/huangxu-hub/llm-transcript-postcorrection)** &nbsp; `Research internship · Phase 2` · `Collaborative`
+**[Explore the full research project →](RESEARCH.md)**
 
-Original post-correction application source supplied by collaborator [Zhihao Guo](https://github.com/zhihao-guo). Conservative LLM text correction, discourse enrichment, glossary and local correction memory, Streamlit human validation, segmentation editing and export. The public release excludes confidential data and credentials, and includes a synthetic example with four passing offline tests.
+<table>
+<tr>
+<td width="50%" valign="top">
+<b><a href="https://github.com/huangxu-hub/speaker-diarization-transcription">Phase 1 — Diarization &amp; transcription ↗</a></b><br/>
+<sub>Python · pyannote.audio · Whisper</sub><br/><br/>
+Speaker segmentation, embeddings and clustering, timestamp alignment and quality analysis. Recovered research scripts and a separate demonstration.
+</td>
+<td width="50%" valign="top">
+<b><a href="https://github.com/huangxu-hub/llm-transcript-postcorrection">Phase 2 — LLM post-correction &amp; enrichment ↗</a></b><br/>
+<sub>Python · Qwen · Gemma · Streamlit</sub><br/><br/>
+Original application source supplied by collaborator <a href="https://github.com/zhihao-guo">Zhihao Guo</a>: conservative text correction, discourse enrichment, human validation and exports. Four offline tests passed.
+</td>
+</tr>
+</table>
+
+<sub>Public code is organized by phase; private interview data and credentials are excluded. The recovered repositories have not been verified together as a one-command pipeline.</sub>
+
+### Other academic projects and learning prototypes
 
 <table>
 <tr>
